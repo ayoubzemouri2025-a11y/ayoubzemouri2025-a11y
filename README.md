@@ -25,6 +25,12 @@ I hold an MSc in Electromechanical Engineering from Vrije Universiteit Brussel. 
 
 ## Featured Projects
 
+### [SecureAuth — Python MFA and security monitoring](https://github.com/ayoubzemouri2025-a11y/SecureAuth-MFA)
+
+I built a desktop lab to see how authentication failures appear in event logs. It combines bcrypt password checks, mobile TOTP codes and SQLite replay protection. The dashboard tracks failed logins, lockouts and rejected code reuse.
+
+[View the dashboard](https://github.com/ayoubzemouri2025-a11y/SecureAuth-MFA/blob/main/docs/screenshots/dashboard.webp) · [Explore the tests](https://github.com/ayoubzemouri2025-a11y/SecureAuth-MFA/blob/main/test_security.py)
+
 ### [CPU monitoring and alert recovery](https://github.com/ayoubzemouri2025-a11y/datacenter-engineering-lab/blob/main/02-zabbix/case-study-002-cpu-trigger-recovery.md)
 
 I configured a 15% CPU threshold in Zabbix and tested it under controlled load. The event history showed a warning at 15:00:35 and automatic recovery at 15:01:24. The alert remained active for **49 seconds**.
